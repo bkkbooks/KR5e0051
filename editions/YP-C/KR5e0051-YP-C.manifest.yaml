@@ -1,0 +1,149 @@
+canonical_identifier: bkk:krp/KR5e0051/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5e0051/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洞玄金玉集
+  date: '2015-08-29 02:09:29.775899'
+  source:
+    repository: kanripo
+    path: KR5e0051
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0051_000-YP-C.yaml, hash: 'sha256:8caebf9ee953550660513d03ab9523983a22b29ee49abf55242dd6354b1b6cae'}
+  - {seq: 1, filename: KR5e0051_001-YP-C.yaml, hash: 'sha256:6fc3bd459865ece44a4723a8bc97adc227a92e8da35f20e154f970846aaea3e0'}
+  - {seq: 2, filename: KR5e0051_002-YP-C.yaml, hash: 'sha256:f923755fd6580d1d98491e94539ac615b8aff86e962950dbaf542f4ab9b0c969'}
+  - {seq: 3, filename: KR5e0051_003-YP-C.yaml, hash: 'sha256:c69d9b96536cda88fa2c163cf4fdf4a3610c3d4b5bb32c7d953ce7781e2c219f'}
+  - {seq: 4, filename: KR5e0051_004-YP-C.yaml, hash: 'sha256:4f4cea5fe04f55d21943f9f9f23ed9a32543c866a43808fc7f6a121bfae74a65'}
+  - {seq: 5, filename: KR5e0051_005-YP-C.yaml, hash: 'sha256:fd4fd4d52e9cab9b855c26edc4aae3e72d16933874dfa567c38197d5e0156e11'}
+  - {seq: 6, filename: KR5e0051_006-YP-C.yaml, hash: 'sha256:01b8eb7b429008d2f11dcc3fb62f655ae26f18b5edcec9833452186f09d10b0d'}
+  - {seq: 7, filename: KR5e0051_007-YP-C.yaml, hash: 'sha256:f3f0c2c2c5990f6dc2ca808e900339fd6ed51a81b3ae8d393c325583640b6671'}
+  - {seq: 8, filename: KR5e0051_008-YP-C.yaml, hash: 'sha256:de447237aa5b6db7c7650524e4e93a8b056057db7298304bace4a6ce05d4e980'}
+  - {seq: 9, filename: KR5e0051_009-YP-C.yaml, hash: 'sha256:81cd5601759091fc532145ab1f119167df71bf8f2f61a1c8e5e3400062811cdf'}
+  - {seq: 10, filename: KR5e0051_010-YP-C.yaml, hash: 'sha256:a065c323cd04b08b2795e0a3f5dd570afab36ae25b545eb016b40876d31d0114'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5e0051_001-YP-C.markers.yaml, hash: 'sha256:e4aae7f91d77a0f49212d2821086abcc194159d074f99430376cb5c96cecb869'}
+  - {seq: 2, role: markers, filename: assets/KR5e0051_002-YP-C.markers.yaml, hash: 'sha256:3855ed9b9fbd4c404e1063384feeca83d39bf69f29ee15ba86643290cbb6deeb'}
+  - {seq: 3, role: markers, filename: assets/KR5e0051_003-YP-C.markers.yaml, hash: 'sha256:e0f3db8c6cbf2e902cf9485354116465b723f713398b368f7eedf28987a9c3a0'}
+  - {seq: 4, role: markers, filename: assets/KR5e0051_004-YP-C.markers.yaml, hash: 'sha256:301cef846ded89f57fdbd04da13737a5a698beaccc2d19cdcb1045d35d1e290d'}
+  - {seq: 5, role: markers, filename: assets/KR5e0051_005-YP-C.markers.yaml, hash: 'sha256:52e5e740b8519b74e2967df83e2fb3bf93b469e453af4d5b09359ec980866a7b'}
+  - {seq: 6, role: markers, filename: assets/KR5e0051_006-YP-C.markers.yaml, hash: 'sha256:28a92b80ee5db3fb56f749e0235843490a01adc3246e5f8d81b01532d113ff7a'}
+  - {seq: 7, role: markers, filename: assets/KR5e0051_007-YP-C.markers.yaml, hash: 'sha256:47a3cdd1e4b5c592da4c330e703092367bc0cddfb4b6c037440ecd5fc9afb151'}
+  - {seq: 8, role: markers, filename: assets/KR5e0051_008-YP-C.markers.yaml, hash: 'sha256:71c4edcaac28f8f915a0f886de47e9725a9f3308a5740ed83a389d7e981d7959'}
+  - {seq: 9, role: markers, filename: assets/KR5e0051_009-YP-C.markers.yaml, hash: 'sha256:ce637b0e52215e55019e3e0cbe7f39a9d069f7eb4a450d11797e1414f680235a'}
+  - {seq: 10, role: markers, filename: assets/KR5e0051_010-YP-C.markers.yaml, hash: 'sha256:dbad0563c57cd5c7efffdf359d1157b8c43e196175a99604085a5d1396653622'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5e0051_YP-C_17weiji-06-0001a
+    span:
+    - body
+    - 0
+    - 5749
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5e0051_YP-C_17weiji-06-0025b
+    span:
+    - body
+    - 0
+    - 4529
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5e0051_YP-C_17weiji-06-0044b
+    span:
+    - body
+    - 0
+    - 5507
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5e0051_YP-C_17weiji-06-0065b
+    span:
+    - body
+    - 0
+    - 2727
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR5e0051_YP-C_17weiji-06-0074a
+    span:
+    - body
+    - 0
+    - 2498
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR5e0051_YP-C_17weiji-06-0082b
+    span:
+    - body
+    - 0
+    - 2393
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR5e0051_YP-C_17weiji-06-0089a
+    span:
+    - body
+    - 0
+    - 4630
+  label: juan 007
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR5e0051_YP-C_17weiji-06-0104a
+    span:
+    - body
+    - 0
+    - 6194
+  label: juan 008
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR5e0051_YP-C_17weiji-06-0125b
+    span:
+    - body
+    - 0
+    - 3367
+  label: juan 009
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR5e0051_YP-C_17weiji-06-0136a
+    span:
+    - body
+    - 0
+    - 6844
+  label: juan 010
+  type: section
+  level: 1
+hash: sha256:7e94af3f70f0d6dcfe5a2f5c85e4df19e132ea48a8c2cbaca2a0226578d08539

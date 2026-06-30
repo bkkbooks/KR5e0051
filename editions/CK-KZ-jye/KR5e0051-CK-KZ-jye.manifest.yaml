@@ -1,0 +1,6488 @@
+canonical_identifier: bkk:krp/KR5e0051/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5e0051/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洞玄金玉集
+  date: '2015-08-29 02:09:29.775899'
+  source:
+    repository: kanripo
+    path: KR5e0051
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0051_000-CK-KZ-jye.yaml, hash: 'sha256:ca4b9b46bf285444bdb2f25856ad79a23a7c36106a188eea9c2d66ea3ee995df'}
+  - {seq: 1, filename: KR5e0051_001-CK-KZ-jye.yaml, hash: 'sha256:b0fe2e3567f16c0dc7614ab3aa3f1c858ccb9515b53a5eaa9ad9e90e5661c94f'}
+  - {seq: 2, filename: KR5e0051_002-CK-KZ-jye.yaml, hash: 'sha256:b197d509e2a436fa5ac21b4f45b225fa3985dfac10a628b8b28bde603e2bf3d1'}
+  - {seq: 3, filename: KR5e0051_003-CK-KZ-jye.yaml, hash: 'sha256:c48560a479ca3ce424034a2531c6fdb456fc965c6fafe5c6d5002939df4a3d47'}
+  - {seq: 4, filename: KR5e0051_004-CK-KZ-jye.yaml, hash: 'sha256:7117e602616e3eff50bafde708182b4ff2b0cf31aec4a0f740d3e4bfbf6f8577'}
+  - {seq: 5, filename: KR5e0051_005-CK-KZ-jye.yaml, hash: 'sha256:1950d78cc7e340ebe14a7d7591e0bf9220dd52e14b6fd703794f6db95ebee97e'}
+  - {seq: 6, filename: KR5e0051_006-CK-KZ-jye.yaml, hash: 'sha256:20483ca9020ff9f4cf03302065833f344e3c48f69e805de97eab72b75cc62e0c'}
+  - {seq: 7, filename: KR5e0051_007-CK-KZ-jye.yaml, hash: 'sha256:259da1655e482c56a68c45a9b2a3c0f3529ba356ca8a321b86d1c29a1ec0912a'}
+  - {seq: 8, filename: KR5e0051_008-CK-KZ-jye.yaml, hash: 'sha256:daf4ab3905134e3fe5868535e078b5d22acd2e4bc17eab078d60c620b3e15a33'}
+  - {seq: 9, filename: KR5e0051_009-CK-KZ-jye.yaml, hash: 'sha256:77ede1f2ae74ff42e3260f226fa62375c958a76f20f4b89ed6e4e7540fbe8bdc'}
+  - {seq: 10, filename: KR5e0051_010-CK-KZ-jye.yaml, hash: 'sha256:49482791af2a1c08ead794a675282191ab2e0043c874a962d3a6dcf2d6a9f54d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5e0051_001-CK-KZ-jye.markers.yaml, hash: 'sha256:5b3fdba530e018f8b7ae3113b4efba3d68a70e94e40c1d5496acf39f9f885491'}
+  - {seq: 2, role: markers, filename: assets/KR5e0051_002-CK-KZ-jye.markers.yaml, hash: 'sha256:c94bd30ab8d57bf3620a002e9533321ebec60319c9ba0c980f39c98ad1759e4d'}
+  - {seq: 3, role: markers, filename: assets/KR5e0051_003-CK-KZ-jye.markers.yaml, hash: 'sha256:7bb6bb0276704a4933f9e8a9fee5b3723d231803703bf702fd73923f4501fc80'}
+  - {seq: 4, role: markers, filename: assets/KR5e0051_004-CK-KZ-jye.markers.yaml, hash: 'sha256:71e64b9963dcfc0d9224fa6a0da2066840c7621aaed81c5e01f7ac741446ef1b'}
+  - {seq: 5, role: markers, filename: assets/KR5e0051_005-CK-KZ-jye.markers.yaml, hash: 'sha256:ad2160977511be78cedc322af3fa8f10d59f8f13867c4ef94fc9bdcbc8a08fda'}
+  - {seq: 6, role: markers, filename: assets/KR5e0051_006-CK-KZ-jye.markers.yaml, hash: 'sha256:da8fecdb0c9c975ce4728bd3f514b1e0c3453fcac3ba7ce96f700d1aa2d68bd8'}
+  - {seq: 7, role: markers, filename: assets/KR5e0051_007-CK-KZ-jye.markers.yaml, hash: 'sha256:cd210a54dac02fe96cbadf91c848b9c1cf0d7d0477640947672945514c743744'}
+  - {seq: 8, role: markers, filename: assets/KR5e0051_008-CK-KZ-jye.markers.yaml, hash: 'sha256:430e3c047f1121c2808b673e4824a168c81d5e4808849a8371744797a302a97e'}
+  - {seq: 9, role: markers, filename: assets/KR5e0051_009-CK-KZ-jye.markers.yaml, hash: 'sha256:59a9f0ca202baac425f896e8547c2c3e61d5740f1f205c8445d3f37aad7c30f0'}
+  - {seq: 10, role: markers, filename: assets/KR5e0051_010-CK-KZ-jye.markers.yaml, hash: 'sha256:8673a9f37f666954b73f5417e39116a044f3c998b13abf671615c747048f17ad'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h2
+    span:
+    - body
+    - 0
+    - 106
+  label: 七言絕句
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h3
+    span:
+    - body
+    - 106
+    - 134
+  label: 讚重陽憫化妙行眞人
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h4
+    span:
+    - body
+    - 134
+    - 162
+  label: 繼重陽眞人韻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h5
+    span:
+    - body
+    - 162
+    - 248
+  label: 述懷
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h6
+    span:
+    - body
+    - 248
+    - 966
+  label: 和長安藥王二郎韻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h7
+    span:
+    - body
+    - 966
+    - 994
+  label: 贈長安眾道友
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h8
+    span:
+    - body
+    - 994
+    - 1022
+  label: 贈長安郭子聰機宜韻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h9
+    span:
+    - body
+    - 1022
+    - 1050
+  label: 和盧知縣韻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h10
+    span:
+    - body
+    - 1050
+    - 1339
+  label: 贈長安孔公昆仲彭子元
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h11
+    span:
+    - body
+    - 1339
+    - 1454
+  label: 題京兆統軍司王令史欽古堂
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h12
+    span:
+    - body
+    - 1454
+    - 1482
+  label: 到馬坊見小李講師看南華經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h13
+    span:
+    - body
+    - 1482
+    - 1510
+  label: 贈馬坊菴主劉先生
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h14
+    span:
+    - body
+    - 1510
+    - 1538
+  label: 鄠縣小張索
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h15
+    span:
+    - body
+    - 1538
+    - 1566
+  label: 鄠縣小王索
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h16
+    span:
+    - body
+    - 1566
+    - 1594
+  label: 贈慶眞徐清神
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h17
+    span:
+    - body
+    - 1594
+    - 1622
+  label: 贈鄠縣仵解元
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h18
+    span:
+    - body
+    - 1622
+    - 1650
+  label: 贈鄠縣獨孤五郎
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h19
+    span:
+    - body
+    - 1650
+    - 1678
+  label: 過鄠郊渼陂空翠堂作詩贈耀州梁¶<md:KR5e0051_HFL_001-009a>¶姑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h20
+    span:
+    - body
+    - 1678
+    - 1706
+  label: 醴泉裴公索
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h21
+    span:
+    - body
+    - 1706
+    - 1734
+  label: 贈淳化何先生斑竹杖爲路贐
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h22
+    span:
+    - body
+    - 1734
+    - 1762
+  label: 丁酉下元日出環牆¶<md:KR5e0051_HFL_001-009b>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h23
+    span:
+    - body
+    - 1762
+    - 1790
+  label: 再遇(師父重陽憫化妙行眞人師叔玉蟾普明澄寂眞人)
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h24
+    span:
+    - body
+    - 1790
+    - 1818
+  label: 仲冬二十八日復入環墻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h25
+    span:
+    - body
+    - 1818
+    - 1956
+  label: 封門窗
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h26
+    span:
+    - body
+    - 1956
+    - 1984
+  label: 釣中李大乘復用前韻¶<md:KR5e0051_HFL_001-010b>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h27
+    span:
+    - body
+    - 1984
+    - 2099
+  label: 復贈李大乘四首
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h28
+    span:
+    - body
+    - 2099
+    - 2127
+  label: 還趙公方帽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h29
+    span:
+    - body
+    - 2127
+    - 2155
+  label: 李濟川夢得爨先生傳詩一絕予因¶和之以讚美焉
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h30
+    span:
+    - body
+    - 2155
+    - 2183
+  label: 贈華亭縣菴主張大悟
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h31
+    span:
+    - body
+    - 2183
+    - 2211
+  label: 贈華亭縣道友
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h32
+    span:
+    - body
+    - 2211
+    - 2239
+  label: 贈何氏乃焦公之妻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h33
+    span:
+    - body
+    - 2239
+    - 2296
+  label: 冬至日钁隴州同知李鎮國炭
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h34
+    span:
+    - body
+    - 2296
+    - 2324
+  label: 謝隴州筆劉三郎羊皮被
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h35
+    span:
+    - body
+    - 2324
+    - 2352
+  label: 别隴州¶<md:KR5e0051_HFL_001-012b>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h36
+    span:
+    - body
+    - 2352
+    - 2380
+  label: 庚子七月二十九日題終南太平宫¶南斗閣東壁
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h37
+    span:
+    - body
+    - 2380
+    - 2437
+  label: 庚子八月二十四日長安祈雨
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h38
+    span:
+    - body
+    - 2437
+    - 2465
+  label: 赴駕古謀克齋遇鶴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h39
+    span:
+    - body
+    - 2465
+    - 2790
+  label: 五臺月長老來點茶詢予曰古人言¶雲在青霄水在瓶如
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h40
+    span:
+    - body
+    - 2790
+    - 2818
+  label: 和耀州銀王二先生韻¶<md:KR5e0051_HFL_001-015a>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h41
+    span:
+    - body
+    - 2818
+    - 2846
+  label: 復用韻贈河中侯先生昆仲
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h42
+    span:
+    - body
+    - 2846
+    - 2903
+  label: 和敷政縣雷公
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h43
+    span:
+    - body
+    - 2903
+    - 2931
+  label: 元日作
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h44
+    span:
+    - body
+    - 2931
+    - 2959
+  label: 贈高陵劉殿試諱夢松
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h45
+    span:
+    - body
+    - 2959
+    - 2987
+  label: 勸遊春者
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h46
+    span:
+    - body
+    - 2987
+    - 3044
+  label: 和小圃書事戒遊賞者
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h47
+    span:
+    - body
+    - 3044
+    - 3072
+  label: 題紙扇
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h48
+    span:
+    - body
+    - 3072
+    - 3100
+  label: 對榴花作¶<md:KR5e0051_HFL_001-016b>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h49
+    span:
+    - body
+    - 3100
+    - 3128
+  label: 白馬河西淨業莊相公見惠彎竹拄¶杖以詩贈之
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h50
+    span:
+    - body
+    - 3128
+    - 3156
+  label: 嘆人只會喫飯痾屎未嘗留心於性¶命
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h51
+    span:
+    - body
+    - 3156
+    - 3190
+  label: 世人執古人句一聯先須歷遍人間¶事然後搜尋出世機
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h52
+    span:
+    - body
+    - 3190
+    - 3218
+  label: 警愚人
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h53
+    span:
+    - body
+    - 3218
+    - 3246
+  label: 警兇徒
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h54
+    span:
+    - body
+    - 3246
+    - 3274
+  label: 十六障
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h55
+    span:
+    - body
+    - 3274
+    - 3302
+  label: 分邪正
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h56
+    span:
+    - body
+    - 3302
+    - 3330
+  label: 勸人決烈入道
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h57
+    span:
+    - body
+    - 3330
+    - 3387
+  label: 贈眾道友¶<md:KR5e0051_HFL_001-018a>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h58
+    span:
+    - body
+    - 3387
+    - 3473
+  label: 示門人
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h59
+    span:
+    - body
+    - 3473
+    - 3501
+  label: 寄李濟川
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h60
+    span:
+    - body
+    - 3501
+    - 3529
+  label: 贈魯姑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h61
+    span:
+    - body
+    - 3529
+    - 3557
+  label: 贈松溪散人薛姑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h62
+    span:
+    - body
+    - 3557
+    - 3585
+  label: 贈柴姑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h63
+    span:
+    - body
+    - 3585
+    - 3613
+  label: 贈霜溪散人顏姑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h64
+    span:
+    - body
+    - 3613
+    - 3641
+  label: 京兆府牒發還鄕故作是詩以謝統¶<md:KR5e0051_HFL_001-019b>¶軍
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h65
+    span:
+    - body
+    - 3641
+    - 3669
+  label: 旣蒙牒發不得已而別京兆故作是¶詩也
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h66
+    span:
+    - body
+    - 3669
+    - 3697
+  label: 河中府安公索
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h67
+    span:
+    - body
+    - 3697
+    - 3933
+  label: 行化到黃羊店會王公解元話及黃¶英卿殿試五十三歲
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h68
+    span:
+    - body
+    - 3933
+    - 3990
+  label: 贈武陟縣薛押司
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h69
+    span:
+    - body
+    - 3990
+    - 4018
+  label: 勸淇門屠者¶<md:KR5e0051_HFL_001-021b>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h70
+    span:
+    - body
+    - 4018
+    - 4046
+  label: 開州道友求
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h71
+    span:
+    - body
+    - 4046
+    - 4074
+  label: 和道友韻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h72
+    span:
+    - body
+    - 4074
+    - 4102
+  label: 因見淄州李三官人秉白芭蕉扇作
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h73
+    span:
+    - body
+    - 4102
+    - 4130
+  label: 繼濰州耿公大師韻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h74
+    span:
+    - body
+    - 4130
+    - 4168
+  label: 昌樂道友送余登途至孤山下共看¶石上仙蹤余遂口占
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h75
+    span:
+    - body
+    - 4168
+    - 4201
+  label: 萊州節副內奉贈古詩徒單內奉昨¶<md:KR5e0051_HFL_001-022b>¶日偶得一觀因繼元
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h76
+    span:
+    - body
+    - 4201
+    - 4229
+  label: 和任公韻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h77
+    span:
+    - body
+    - 4229
+    - 4257
+  label: 贈黃縣西高村回光菴主馬從仕
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h78
+    span:
+    - body
+    - 4257
+    - 4285
+  label: 咒黃縣全眞菴枯竹¶<md:KR5e0051_HFL_001-023a>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h79
+    span:
+    - body
+    - 4285
+    - 4313
+  label: 喜松活
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h80
+    span:
+    - body
+    - 4313
+    - 4409
+  label: 大定癸卯六月三日黃縣道友邀予¶居金玉菴環堵於內
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h81
+    span:
+    - body
+    - 4409
+    - 4437
+  label: 繼登州倉使韻
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h82
+    span:
+    - body
+    - 4437
+    - 4465
+  label: 繼登州祝同監韻¶<md:KR5e0051_HFL_001-024a>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h83
+    span:
+    - body
+    - 4465
+    - 4551
+  label: 和甯海孫公執殿試
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h84
+    span:
+    - body
+    - 4551
+    - 4579
+  label: 和甯海范學正
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h85
+    span:
+    - body
+    - 4579
+    - 4607
+  label: 還姜菴主葫瓢并背心以詩贈之
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h86
+    span:
+    - body
+    - 4607
+    - 4635
+  label: 樂人楊和之索
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h87
+    span:
+    - body
+    - 4635
+    - 4663
+  label: 換長闌于天錫拄杖
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h88
+    span:
+    - body
+    - 4663
+    - 4691
+  label: 贈燭律師拐
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h89
+    span:
+    - body
+    - 4691
+    - 4719
+  label: 述懷
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h90
+    span:
+    - body
+    - 4719
+    - 4747
+  label: 壬寅九月二十一日范明叔處作¶<md:KR5e0051_HFL_001-025b>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5e0051_CK-KZ-jye_001-h91
+    span:
+    - body
+    - 4747
+    - 4949
+  label: 繼綦大成韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h1
+    span:
+    - body
+    - 0
+    - 28
+  label: 酬于天錫彎竹杖
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h2
+    span:
+    - body
+    - 28
+    - 56
+  label: 萊陽道友具餳供因而有作
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h3
+    span:
+    - body
+    - 56
+    - 84
+  label: 歌舞
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h4
+    span:
+    - body
+    - 84
+    - 112
+  label: 功成
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h5
+    span:
+    - body
+    - 112
+    - 140
+  label: 赴萊陽黃籙加持高功李講師見貽¶詩韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h6
+    span:
+    - body
+    - 140
+    - 230
+  label: 題文登于疃于菴主契遇菴
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h7
+    span:
+    - body
+    - 230
+    - 258
+  label: 功圓
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h8
+    span:
+    - body
+    - 258
+    - 381
+  label: 遇靖遠鎭閻公問予曰幾時東遊以¶詩答之
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h9
+    span:
+    - body
+    - 381
+    - 434
+  label: 和譚仙韻(藏頭拆字)
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h10
+    span:
+    - body
+    - 434
+    - 483
+  label: 聯珠(二首)
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h11
+    span:
+    - body
+    - 483
+    - 503
+  label: 京兆臺院寺尼通師來獻香以詩贈¶之(攢二字)
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h12
+    span:
+    - body
+    - 503
+    - 556
+  label: 贈王孔目
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h13
+    span:
+    - body
+    - 556
+    - 642
+  label: 和京兆府揚學錄詩
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h14
+    span:
+    - body
+    - 642
+    - 670
+  label: 赴子午鎮千道會
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h15
+    span:
+    - body
+    - 670
+    - 833
+  label: 因覽鄠縣仵壽之與眾道友唱和楊¶清叟東軒籜龍過母
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h16
+    span:
+    - body
+    - 833
+    - 857
+  label: 贈鄠縣修全眞堂會首許典史(連珠)
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h17
+    span:
+    - body
+    - 857
+    - 885
+  label: 贈鄠縣劉姑
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h18
+    span:
+    - body
+    - 885
+    - 913
+  label: 贈畢家莊田先生
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h19
+    span:
+    - body
+    - 913
+    - 942
+  label: 贈任守一任通一宋明一于清一淳¶于抱一于知一劉眞
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h20
+    span:
+    - body
+    - 942
+    - 975
+  label: 再遊終南太平宫復用前韻贈知宫¶元德茂題眞君殿前
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h21
+    span:
+    - body
+    - 975
+    - 1039
+  label: 余在終南太平宫會京兆府運副陳¶公同眾官一時以詩
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h22
+    span:
+    - body
+    - 1039
+    - 1096
+  label: 和盩厔縣劉宰韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h23
+    span:
+    - body
+    - 1096
+    - 1153
+  label: 和司竹監使劉公
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h24
+    span:
+    - body
+    - 1153
+    - 1210
+  label: 復和劉宰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h25
+    span:
+    - body
+    - 1210
+    - 1267
+  label: 又和運副
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h26
+    span:
+    - body
+    - 1267
+    - 1324
+  label: 復和劉宰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h27
+    span:
+    - body
+    - 1324
+    - 1377
+  label: 道過岐陽趙公綽殿試(聯珠)
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h28
+    span:
+    - body
+    - 1377
+    - 1434
+  label: 和吳元素詩
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h29
+    span:
+    - body
+    - 1434
+    - 1462
+  label: 和隴州都目鄭承德
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h30
+    span:
+    - body
+    - 1462
+    - 1497
+  label: 大定十八年八月一日復往西北雲¶遊過鳳鳴蒙道友有
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h31
+    span:
+    - body
+    - 1497
+    - 1525
+  label: 下龍門山訪亭川復用前韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h32
+    span:
+    - body
+    - 1525
+    - 1553
+  label: 再遊鳳鳴復用前韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h33
+    span:
+    - body
+    - 1553
+    - 1621
+  label: 和隴州王全道解元
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h34
+    span:
+    - body
+    - 1621
+    - 1736
+  label: 余到華亭蒙終南縣趙主簿見寄佳¶什謹依韻和之
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h35
+    span:
+    - body
+    - 1736
+    - 1764
+  label: 和文登縣遲先生韻令往龍門山參¶問邱仙
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h36
+    span:
+    - body
+    - 1764
+    - 1792
+  label: 贈張大悟¶<md:KR5e0051_HFL_002-011a>
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h37
+    span:
+    - body
+    - 1792
+    - 1820
+  label: 贈焦大覺
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h38
+    span:
+    - body
+    - 1820
+    - 1848
+  label: 贈裴大器
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h39
+    span:
+    - body
+    - 1848
+    - 1876
+  label: 贈程大椿
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h40
+    span:
+    - body
+    - 1876
+    - 1904
+  label: 贈荔菲大隱
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h41
+    span:
+    - body
+    - 1904
+    - 1932
+  label: 贈董大德
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h42
+    span:
+    - body
+    - 1932
+    - 1960
+  label: 贈元大善
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h43
+    span:
+    - body
+    - 1960
+    - 1988
+  label: 贈趙大慈
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h44
+    span:
+    - body
+    - 1988
+    - 2045
+  label: 贈李大乘二首
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h45
+    span:
+    - body
+    - 2045
+    - 2123
+  label: 和李大乘韻¶<md:KR5e0051_HFL_002-012b>
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h46
+    span:
+    - body
+    - 2123
+    - 2180
+  label: 和華亭光教院淨公長老韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h47
+    span:
+    - body
+    - 2180
+    - 2208
+  label: 謹繼祖師純陽眞人韻贈華亭磁窰¶鄭公
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h48
+    span:
+    - body
+    - 2208
+    - 2323
+  label: 和平凉府戸判耿朝列四首
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h49
+    span:
+    - body
+    - 2323
+    - 2351
+  label: 贈平凉府趙菴主
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h50
+    span:
+    - body
+    - 2351
+    - 2375
+  label: 聯珠
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h51
+    span:
+    - body
+    - 2375
+    - 2399
+  label: 藏頭拆字
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h52
+    span:
+    - body
+    - 2399
+    - 2427
+  label: 隨緣度日¶<md:KR5e0051_HFL_002-014b>
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h53
+    span:
+    - body
+    - 2427
+    - 2455
+  label: 和坊州曹解元妻無爲散人賈無二¶韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h54
+    span:
+    - body
+    - 2455
+    - 2483
+  label: 和淄州李先生韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h55
+    span:
+    - body
+    - 2483
+    - 2511
+  label: 借洰洱成解元韻¶<md:KR5e0051_HFL_002-015a>
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h56
+    span:
+    - body
+    - 2511
+    - 2535
+  label: 聯珠
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h57
+    span:
+    - body
+    - 2535
+    - 2588
+  label: 藏頭拆字
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h58
+    span:
+    - body
+    - 2588
+    - 2616
+  label: 醵朝縣道友買酒轉與老姚仙飲
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h59
+    span:
+    - body
+    - 2616
+    - 2644
+  label: 醵博州荏平丁家塊務酒官轉與老¶姚仙飲
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h60
+    span:
+    - body
+    - 2644
+    - 2672
+  label: 醵興利鎮酒監
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h61
+    span:
+    - body
+    - 2672
+    - 2700
+  label: 醵沙鎮酒監
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h62
+    span:
+    - body
+    - 2700
+    - 2728
+  label: 醵豐齊酒監
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h63
+    span:
+    - body
+    - 2728
+    - 2756
+  label: 贈淇門道友
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h64
+    span:
+    - body
+    - 2756
+    - 2784
+  label: 壬寅九月二十二日題重遇亭
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h65
+    span:
+    - body
+    - 2784
+    - 2899
+  label: 和綦殿試韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h66
+    span:
+    - body
+    - 2899
+    - 2927
+  label: 繼燭律師韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h67
+    span:
+    - body
+    - 2927
+    - 2984
+  label: 繼馬和夫韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h68
+    span:
+    - body
+    - 2984
+    - 3012
+  label: 繼甯海劉司判韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h69
+    span:
+    - body
+    - 3012
+    - 3040
+  label: 文登縣禪院奇監寺僧出示羅漢古¶頌令予和之
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h70
+    span:
+    - body
+    - 3040
+    - 3068
+  label: 繼于疃郭同監韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h71
+    span:
+    - body
+    - 3068
+    - 3096
+  label: 繼郭正卿韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h72
+    span:
+    - body
+    - 3096
+    - 3124
+  label: 繼郭百安韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h73
+    span:
+    - body
+    - 3124
+    - 3152
+  label: 繼郭六官人韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h74
+    span:
+    - body
+    - 3152
+    - 3180
+  label: 繼于五郎韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h75
+    span:
+    - body
+    - 3180
+    - 3323
+  label: 赴登州請道過王遲店蒙秦亭于解¶元見惠佳什勉繼高
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h76
+    span:
+    - body
+    - 3323
+    - 3351
+  label: 繼秦亭姜先生韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h77
+    span:
+    - body
+    - 3351
+    - 3379
+  label: 繼福山縣馬德修韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h78
+    span:
+    - body
+    - 3379
+    - 3407
+  label: 題文山孫會首畫三仙圖
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h79
+    span:
+    - body
+    - 3407
+    - 3435
+  label: 和密州王先生韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h80
+    span:
+    - body
+    - 3435
+    - 3463
+  label: 明月道人于元通詠黃縣西高村馬¶從仕回光菴謹次元　　韻
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h81
+    span:
+    - body
+    - 3463
+    - 3491
+  label: 萊陽綦政索
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h82
+    span:
+    - body
+    - 3491
+    - 3515
+  label: 雲禪求問
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h83
+    span:
+    - body
+    - 3515
+    - 3764
+  label: 和萊陽張殿試韻十首
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5e0051_CK-KZ-jye_002-h84
+    span:
+    - body
+    - 3764
+    - 3764
+  label: 得遇
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h1
+    span:
+    - body
+    - 0
+    - 28
+  label: 自覺
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h2
+    span:
+    - body
+    - 28
+    - 56
+  label: 辭家
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h3
+    span:
+    - body
+    - 56
+    - 84
+  label: 遊秦
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h4
+    span:
+    - body
+    - 84
+    - 112
+  label: 起慈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h5
+    span:
+    - body
+    - 112
+    - 140
+  label: 忘念
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h6
+    span:
+    - body
+    - 140
+    - 226
+  label: 示門人
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h7
+    span:
+    - body
+    - 226
+    - 457
+  label: 勸世¶<md:KR5e0051_HFL_003-002b>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h8
+    span:
+    - body
+    - 457
+    - 572
+  label: 寄鄕人
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h9
+    span:
+    - body
+    - 572
+    - 600
+  label: 贈京兆府徐孔目
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h10
+    span:
+    - body
+    - 600
+    - 657
+  label: 寄京兆劉法司
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h11
+    span:
+    - body
+    - 657
+    - 685
+  label: 贈鄠縣老張姑洎眾女姑
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h12
+    span:
+    - body
+    - 685
+    - 713
+  label: 贈鄠縣王姑暨眾女姑
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h13
+    span:
+    - body
+    - 713
+    - 741
+  label: 贈鄠縣趙姑暨眾女姑
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h14
+    span:
+    - body
+    - 741
+    - 769
+  label: 贈柳蔣辛老宿
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h15
+    span:
+    - body
+    - 769
+    - 826
+  label: 秦鎮酒都監王武德小娘子告出家¶以詩贈之
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h16
+    span:
+    - body
+    - 826
+    - 854
+  label: 寄咸陽小張錄事暨眾道友
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h17
+    span:
+    - body
+    - 854
+    - 882
+  label: 贈乾州高常善
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h18
+    span:
+    - body
+    - 882
+    - 910
+  label: 贈武功時先生¶<md:KR5e0051_HFL_003-006a>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h19
+    span:
+    - body
+    - 910
+    - 938
+  label: 贈鳳翔小李仙
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h20
+    span:
+    - body
+    - 938
+    - 966
+  label: 贈隴州賀孔目
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h21
+    span:
+    - body
+    - 966
+    - 994
+  label: 贈隴州尚書表
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h22
+    span:
+    - body
+    - 994
+    - 1041
+  label: 余復别隴汧重訪龍門山有李子和¶解元相餞至勾兜堡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h23
+    span:
+    - body
+    - 1041
+    - 1069
+  label: 隴州李子和解元入道訓法名大莖¶號靈根子
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h24
+    span:
+    - body
+    - 1069
+    - 1097
+  label: 儒醫高孝叔索
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h25
+    span:
+    - body
+    - 1097
+    - 1125
+  label: 贈隴州續玄機
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h26
+    span:
+    - body
+    - 1125
+    - 1153
+  label: 贈隴州淡善柔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h27
+    span:
+    - body
+    - 1153
+    - 1181
+  label: 贈郭善能¶<md:KR5e0051_HFL_003-007b>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h28
+    span:
+    - body
+    - 1181
+    - 1209
+  label: 贈魏道清
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h29
+    span:
+    - body
+    - 1209
+    - 1237
+  label: 贈張玄成
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h30
+    span:
+    - body
+    - 1237
+    - 1265
+  label: 贈隴州趙八郎
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h31
+    span:
+    - body
+    - 1265
+    - 1293
+  label: 贈隴州辛司候七首
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h32
+    span:
+    - body
+    - 1293
+    - 1415
+  label: 隴州辛司候到官三月見余勸學道¶渠云念某纔請得三
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h33
+    span:
+    - body
+    - 1415
+    - 1443
+  label: 隴州蕭公索詩兼呈辛公司候
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h34
+    span:
+    - body
+    - 1443
+    - 1463
+  label: 贈隴州鄭承德辛司候(攢三字起)
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h35
+    span:
+    - body
+    - 1463
+    - 1491
+  label: 贈華亭馬玄中
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h36
+    span:
+    - body
+    - 1491
+    - 1519
+  label: 贈華亭董遇師十三歲入道
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h37
+    span:
+    - body
+    - 1519
+    - 1547
+  label: 贈白巖鎮魯周瑞
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h38
+    span:
+    - body
+    - 1547
+    - 1575
+  label: 贈化平縣朱玄覺
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h39
+    span:
+    - body
+    - 1575
+    - 1603
+  label: 贈鄭善信
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h40
+    span:
+    - body
+    - 1603
+    - 1631
+  label: 贈化平縣趙至柔¶<md:KR5e0051_HFL_003-010a>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h41
+    span:
+    - body
+    - 1631
+    - 1775
+  label: 贈坊州曹解元
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h42
+    span:
+    - body
+    - 1775
+    - 1803
+  label: 贈甯海沙三翁
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h43
+    span:
+    - body
+    - 1803
+    - 1860
+  label: 贈文山周先生
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h44
+    span:
+    - body
+    - 1860
+    - 1913
+  label: 贈長安李茂春
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h45
+    span:
+    - body
+    - 1913
+    - 1913
+  label: 七言律詩
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h46
+    span:
+    - body
+    - 1913
+    - 2027
+  label: 重陽憫化妙行眞人釣予出家故作¶是詩以謝師之慈悲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h47
+    span:
+    - body
+    - 2027
+    - 2083
+  label: 建德
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h48
+    span:
+    - body
+    - 2083
+    - 2253
+  label: 自述¶<md:KR5e0051_HFL_003-012b>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h49
+    span:
+    - body
+    - 2253
+    - 2309
+  label: 連珠頌
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h50
+    span:
+    - body
+    - 2309
+    - 2365
+  label: 完顏侍郎因謂予曰不意先生肯住¶<md:KR5e0051_HFL_003-013b>¶茅菴環堵受如此瀟　　灑因而有作
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h51
+    span:
+    - body
+    - 2365
+    - 2421
+  label: 詠秋景
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h52
+    span:
+    - body
+    - 2421
+    - 2477
+  label: 寄呈高陵劉伯虎殿試
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h53
+    span:
+    - body
+    - 2477
+    - 2590
+  label: 勉門人
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h54
+    span:
+    - body
+    - 2590
+    - 2656
+  label: 挈李大乘入環堵作
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h55
+    span:
+    - body
+    - 2656
+    - 2712
+  label: 呈岐陽丹霞觀張正夫
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h56
+    span:
+    - body
+    - 2712
+    - 2768
+  label: 贈李大乘兼呈淨公長老
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h57
+    span:
+    - body
+    - 2768
+    - 2824
+  label: 贈涇陽張先生
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h58
+    span:
+    - body
+    - 2824
+    - 2880
+  label: 和月窬老人
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h59
+    span:
+    - body
+    - 2880
+    - 2936
+  label: 和高內奉
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h60
+    span:
+    - body
+    - 2936
+    - 2992
+  label: 和甯伯功惠銀杏詩
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h61
+    span:
+    - body
+    - 2992
+    - 3048
+  label: 訪秀林長老張德通殿試
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h62
+    span:
+    - body
+    - 3048
+    - 3104
+  label: 吳正心趙霜心魏霖從余訪圭峯
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h63
+    span:
+    - body
+    - 3104
+    - 3160
+  label: 寄蒲城陸德甯
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h64
+    span:
+    - body
+    - 3160
+    - 3273
+  label: 耀州劉公夢海蟾學修行以詩贈之
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h65
+    span:
+    - body
+    - 3273
+    - 3329
+  label: 和三水縣王知觀
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h66
+    span:
+    - body
+    - 3329
+    - 3385
+  label: 和司公周監使
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h67
+    span:
+    - body
+    - 3385
+    - 3441
+  label: 和甯海軍孫公執殿試
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h68
+    span:
+    - body
+    - 3441
+    - 3497
+  label: 過修善村求齋
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h69
+    span:
+    - body
+    - 3497
+    - 3553
+  label: 契遇菴
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h70
+    span:
+    - body
+    - 3553
+    - 3609
+  label: 福山縣周彬甫索
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h71
+    span:
+    - body
+    - 3609
+    - 3665
+  label: 福山縣劉公索
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h72
+    span:
+    - body
+    - 3665
+    - 3721
+  label: 福山縣單一翁索
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h73
+    span:
+    - body
+    - 3721
+    - 3777
+  label: 贈黃縣馬從仕
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h74
+    span:
+    - body
+    - 3777
+    - 3833
+  label: 加持馬從仕宅醮
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h75
+    span:
+    - body
+    - 3833
+    - 3946
+  label: 和萊陽楊殿試韻
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h76
+    span:
+    - body
+    - 3946
+    - 3998
+  label: 述懷藏頭拆字
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h77
+    span:
+    - body
+    - 3998
+    - 4050
+  label: 自詠¶<md:KR5e0051_HFL_003-021a>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h78
+    span:
+    - body
+    - 4050
+    - 4102
+  label: 過圭峯卽事
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h79
+    span:
+    - body
+    - 4102
+    - 4154
+  label: 京兆府任公索
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h80
+    span:
+    - body
+    - 4154
+    - 4206
+  label: 任判官求
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h81
+    span:
+    - body
+    - 4206
+    - 4258
+  label: 和月窬老人
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h82
+    span:
+    - body
+    - 4258
+    - 4310
+  label: 和吳元素¶<md:KR5e0051_HFL_003-022a>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h83
+    span:
+    - body
+    - 4310
+    - 4362
+  label: 和平凉陳學正
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h84
+    span:
+    - body
+    - 4362
+    - 4414
+  label: 和于內奉韻
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h85
+    span:
+    - body
+    - 4414
+    - 4466
+  label: 贈黃縣衛彥周
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h86
+    span:
+    - body
+    - 4466
+    - 4518
+  label: 和張公殿試
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h87
+    span:
+    - body
+    - 4518
+    - 4570
+  label: 贈三光會首周彬甫¶<md:KR5e0051_HFL_003-023a>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h88
+    span:
+    - body
+    - 4570
+    - 4622
+  label: 和縣尉王武略
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h89
+    span:
+    - body
+    - 4622
+    - 4674
+  label: 和甯海劉殿試
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h90
+    span:
+    - body
+    - 4674
+    - 4779
+  label: 和范壽鄉殿試
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h91
+    span:
+    - body
+    - 4779
+    - 4831
+  label: 和于百壽韻¶<md:KR5e0051_HFL_003-024a>
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5e0051_CK-KZ-jye_003-h92
+    span:
+    - body
+    - 4831
+    - 4855
+  label: 和崑嵛于華叔韻
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h1
+    span:
+    - body
+    - 0
+    - 0
+  label: 七言長篇
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h2
+    span:
+    - body
+    - 0
+    - 84
+  label: 自喻
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h3
+    span:
+    - body
+    - 84
+    - 252
+  label: 臘日海上見海市用東坡韻
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h4
+    span:
+    - body
+    - 252
+    - 420
+  label: 甯海軍判官烏延烏出次韻¶<md:KR5e0051_HFL_004-002a>
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h5
+    span:
+    - body
+    - 420
+    - 588
+  label: 次韻
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h6
+    span:
+    - body
+    - 588
+    - 756
+  label: 復用前韻
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h7
+    span:
+    - body
+    - 756
+    - 927
+  label: 癸卯四月行化道過福山因借坡公¶海市詩韻以述懷贈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h8
+    span:
+    - body
+    - 927
+    - 1077
+  label: 予行化芝陽特承蓬萊道眾見訪相¶別索詩爲借坡公韻
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h9
+    span:
+    - body
+    - 1077
+    - 1233
+  label: 黄邑修設黃籙邀予作度師旣至加¶持于全眞菴借東坡
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h10
+    span:
+    - body
+    - 1233
+    - 1806
+  label: 勉賡彥濟海市詩韻攢三字
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h11
+    span:
+    - body
+    - 1806
+    - 1806
+  label: 五言絕句
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h12
+    span:
+    - body
+    - 1806
+    - 1826
+  label: 得遇
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h13
+    span:
+    - body
+    - 1826
+    - 1846
+  label: 嘆遼陽高巨才遇而不悟
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h14
+    span:
+    - body
+    - 1846
+    - 1866
+  label: 隱奥
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h15
+    span:
+    - body
+    - 1866
+    - 1886
+  label: 起慈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h16
+    span:
+    - body
+    - 1886
+    - 1906
+  label: 達妙¶<md:KR5e0051_HFL_004-008a>
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h17
+    span:
+    - body
+    - 1906
+    - 1926
+  label: 中選
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h18
+    span:
+    - body
+    - 1926
+    - 1946
+  label: 通玄
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h19
+    span:
+    - body
+    - 1946
+    - 1966
+  label: 長生
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h20
+    span:
+    - body
+    - 1966
+    - 1986
+  label: 僊伴
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h21
+    span:
+    - body
+    - 1986
+    - 2006
+  label: 食韮(九九之數也)
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h22
+    span:
+    - body
+    - 2006
+    - 2026
+  label: 嘆淩霄花
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h23
+    span:
+    - body
+    - 2026
+    - 2046
+  label: 道友怪予清瘦
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h24
+    span:
+    - body
+    - 2046
+    - 2066
+  label: 五體皮袋頌
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h25
+    span:
+    - body
+    - 2066
+    - 2086
+  label: 述懷
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h26
+    span:
+    - body
+    - 2086
+    - 2106
+  label: 隴州環堵至辛平蕭防判以詩贈之¶<md:KR5e0051_HFL_004-009b>
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h27
+    span:
+    - body
+    - 2106
+    - 2126
+  label: 每見道眾無不敬奉遂成一絶謝之
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h28
+    span:
+    - body
+    - 2126
+    - 2130
+  label: 贈李大乘五言詩(攢五字)
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h29
+    span:
+    - body
+    - 2130
+    - 2142
+  label: 贈門弟子
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h30
+    span:
+    - body
+    - 2142
+    - 2183
+  label: 遇仙亭¶<md:KR5e0051_HFL_004-010a>
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR5e0051_CK-KZ-jye_004-h31
+    span:
+    - body
+    - 2183
+    - 2506
+  label: 贈萊州醮首王永暨眾道友
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h1
+    span:
+    - body
+    - 0
+    - 0
+  label: 五言長篇
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h2
+    span:
+    - body
+    - 0
+    - 80
+  label: 慎終如始
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h3
+    span:
+    - body
+    - 80
+    - 185
+  label: 予因遊歷西北抵華亭化到李大乘¶遂借喬君章韻以贈
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h4
+    span:
+    - body
+    - 185
+    - 425
+  label: 借古韻(勸眾道友)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h5
+    span:
+    - body
+    - 425
+    - 485
+  label: 和坊州朝虛子曹瑱韻
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h6
+    span:
+    - body
+    - 485
+    - 485
+  label: 五言律詩
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h7
+    span:
+    - body
+    - 485
+    - 525
+  label: 自述
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h8
+    span:
+    - body
+    - 525
+    - 606
+  label: 和黃縣呼殿試韻
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h9
+    span:
+    - body
+    - 606
+    - 646
+  label: 鄠縣宰公高懷遠見訪求
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h10
+    span:
+    - body
+    - 646
+    - 686
+  label: 贈京兆楊學正
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h11
+    span:
+    - body
+    - 686
+    - 726
+  label: 和岐陽鎮張都監韻
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h12
+    span:
+    - body
+    - 726
+    - 766
+  label: 贈姚玄玉
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h13
+    span:
+    - body
+    - 766
+    - 806
+  label: 和岐陽趙公綽殿試
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h14
+    span:
+    - body
+    - 806
+    - 846
+  label: 贈虢縣段先生
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h15
+    span:
+    - body
+    - 846
+    - 846
+  label: 吟(二十首)
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h16
+    span:
+    - body
+    - 846
+    - 886
+  label: 迷悟吟(贈鳳翔府樂孔目暨道友)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h17
+    span:
+    - body
+    - 886
+    - 926
+  label: 罪福吟(勸眾道友)¶<md:KR5e0051_HFL_005-005a>
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h18
+    span:
+    - body
+    - 926
+    - 966
+  label: 苦樂吟(贈鳳翔府高謀克暨程先生)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h19
+    span:
+    - body
+    - 966
+    - 1006
+  label: 從長吟(寄臨洮府權縣武功烏林答)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h20
+    span:
+    - body
+    - 1006
+    - 1046
+  label: 離塵吟(贈玉峯李慶長暨眾師兄)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h21
+    span:
+    - body
+    - 1046
+    - 1086
+  label: 得遇吟(贈岐陽鎮趙公綽殿試暨眾道友)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h22
+    span:
+    - body
+    - 1086
+    - 1126
+  label: 逍遥吟(臨洮府推高武功遣人賫書來終南祖菴邀請予誓不乘騎加之路遙不克趨赴作此以贈之¶<md:KR5e0051_HFL_005-006a>¶日逍　　遙吟)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h23
+    span:
+    - body
+    - 1126
+    - 1166
+  label: 行道吟(勉門人)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h24
+    span:
+    - body
+    - 1166
+    - 1206
+  label: 三奇吟(自諭)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h25
+    span:
+    - body
+    - 1206
+    - 1246
+  label: 證修吟(勸門人甯貼辦道)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h26
+    span:
+    - body
+    - 1246
+    - 1286
+  label: 眞一吟(贈鳳翔府迎祥觀眾大師)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h27
+    span:
+    - body
+    - 1286
+    - 1326
+  label: 述懷吟(贈華亭居環堵靈陽子李大乘)¶<md:KR5e0051_HFL_005-007a>
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h28
+    span:
+    - body
+    - 1326
+    - 1366
+  label: 日用吟(贈華亭傳燈子張大悟暨眾師兄)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h29
+    span:
+    - body
+    - 1366
+    - 1406
+  label: 固本吟(贈隴州佑德觀王道正)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h30
+    span:
+    - body
+    - 1406
+    - 1446
+  label: 無爲吟(自詠)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h31
+    span:
+    - body
+    - 1446
+    - 1486
+  label: 清淨吟(贈華亭縣宰明威)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h32
+    span:
+    - body
+    - 1486
+    - 1526
+  label: 自然吟(贈隴州蕭防判)¶<md:KR5e0051_HFL_005-008a>
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h33
+    span:
+    - body
+    - 1526
+    - 1566
+  label: 落魄吟(贈眞陽子來靈玉)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h34
+    span:
+    - body
+    - 1566
+    - 1606
+  label: 聖功吟(贈隴州李鎮國)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h35
+    span:
+    - body
+    - 1606
+    - 1634
+  label: 全眞吟(借山堂吟韻)
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h36
+    span:
+    - body
+    - 1634
+    - 1634
+  label: 頌
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h37
+    span:
+    - body
+    - 1634
+    - 1662
+  label: 無有頌
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h38
+    span:
+    - body
+    - 1662
+    - 1690
+  label: 通玄頌
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h39
+    span:
+    - body
+    - 1690
+    - 1718
+  label: 見性頌
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h40
+    span:
+    - body
+    - 1718
+    - 1746
+  label: 和坊州曹解元次子曹守志
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h41
+    span:
+    - body
+    - 1746
+    - 1849
+  label: 和完顏尼福海所聞空中頌四章
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h42
+    span:
+    - body
+    - 1849
+    - 1865
+  label: 贈華亭張四機宜
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h43
+    span:
+    - body
+    - 1865
+    - 1881
+  label: 贈鳳翔府靈童張守清
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h44
+    span:
+    - body
+    - 1881
+    - 1897
+  label: 贈苗一官人
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h45
+    span:
+    - body
+    - 1897
+    - 1913
+  label: 贈隴州小麻先生
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h46
+    span:
+    - body
+    - 1913
+    - 1929
+  label: 贈隴州染趙先生
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h47
+    span:
+    - body
+    - 1929
+    - 1996
+  label: 示門人
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h48
+    span:
+    - body
+    - 1996
+    - 2012
+  label: 贈于內奉先生
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR5e0051_CK-KZ-jye_005-h49
+    span:
+    - body
+    - 2012
+    - 2044
+  label: 修仙立志集句
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h2
+    span:
+    - body
+    - 0
+    - 0
+  label: 六言詩
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h3
+    span:
+    - body
+    - 0
+    - 54
+  label: 題怡老亭¶二首
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h4
+    span:
+    - body
+    - 54
+    - 78
+  label: 復用前韻贈隴州魏司判
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h5
+    span:
+    - body
+    - 78
+    - 102
+  label: 繼胡公講師韻
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h6
+    span:
+    - body
+    - 102
+    - 222
+  label: 讚史先生
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h7
+    span:
+    - body
+    - 222
+    - 222
+  label: 歌
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h8
+    span:
+    - body
+    - 222
+    - 516
+  label: 濟度歌(借東坡韻)
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h9
+    span:
+    - body
+    - 516
+    - 691
+  label: 慈惠歌(藏頭拆字)
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h10
+    span:
+    - body
+    - 691
+    - 823
+  label: 普救歌(藏頭拆字)
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h11
+    span:
+    - body
+    - 823
+    - 1067
+  label: 發嘆歌
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h12
+    span:
+    - body
+    - 1067
+    - 1315
+  label: 和胡講師韻
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h13
+    span:
+    - body
+    - 1315
+    - 1379
+  label: 立身法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h14
+    span:
+    - body
+    - 1379
+    - 1437
+  label: 十了功乃內事非眼前境界眞清眞¶淨自然得之
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR5e0051_CK-KZ-jye_006-h15
+    span:
+    - body
+    - 1437
+    - 2293
+  label: 聯句
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h1
+    span:
+    - body
+    - 0
+    - 84
+  label: 論恩
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h2
+    span:
+    - body
+    - 84
+    - 653
+  label: 十報恩(本名瑞鷓鴣)
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h3
+    span:
+    - body
+    - 653
+    - 709
+  label: 述懷
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h4
+    span:
+    - body
+    - 709
+    - 765
+  label: 上街求乞
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h5
+    span:
+    - body
+    - 765
+    - 821
+  label: 勉門人
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h6
+    span:
+    - body
+    - 821
+    - 877
+  label: 道友問在家能修行否
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h7
+    span:
+    - body
+    - 877
+    - 933
+  label: 贈李校尉
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h8
+    span:
+    - body
+    - 933
+    - 989
+  label: 遇禁煙道友索
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h9
+    span:
+    - body
+    - 989
+    - 1045
+  label: 贈涇陽張書表
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h10
+    span:
+    - body
+    - 1045
+    - 1097
+  label: 贈段先生
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h11
+    span:
+    - body
+    - 1097
+    - 1169
+  label: 甯海長春菴主姜公同眾道友憐予¶行歩艱難造一奚車
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h12
+    span:
+    - body
+    - 1169
+    - 1282
+  label: 文登縣黃籙醮贈道眾
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h13
+    span:
+    - body
+    - 1282
+    - 1282
+  label: 爇心香(本名行香子)
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h14
+    span:
+    - body
+    - 1282
+    - 1348
+  label: 夫婦分離
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h15
+    span:
+    - body
+    - 1348
+    - 1414
+  label: 上街化導¶<md:KR5e0051_HFL_007-007a>
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h16
+    span:
+    - body
+    - 1414
+    - 1480
+  label: 示眾師兄
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h17
+    span:
+    - body
+    - 1480
+    - 1613
+  label: 勸衆師兄求乞殘餘¶<md:KR5e0051_HFL_007-007b>
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h18
+    span:
+    - body
+    - 1613
+    - 1679
+  label: 贈王五先生送環牆內飲膳¶<md:KR5e0051_HFL_007-008a>
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h19
+    span:
+    - body
+    - 1679
+    - 1745
+  label: 詠香
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h20
+    span:
+    - body
+    - 1745
+    - 1811
+  label: 詠鶴¶<md:KR5e0051_HFL_007-008b>
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h21
+    span:
+    - body
+    - 1811
+    - 1877
+  label: 勸世
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h22
+    span:
+    - body
+    - 1877
+    - 1943
+  label: 善惡報¶<md:KR5e0051_HFL_007-009a>
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h23
+    span:
+    - body
+    - 1943
+    - 2009
+  label: 題仵先生東廊
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h24
+    span:
+    - body
+    - 2009
+    - 2075
+  label: 贈張劉二都料¶<md:KR5e0051_HFL_007-009b>
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h25
+    span:
+    - body
+    - 2075
+    - 2141
+  label: 謝興平縣李公翁母布施一子學道
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h26
+    span:
+    - body
+    - 2141
+    - 2207
+  label: 客人樊公索¶<md:KR5e0051_HFL_007-010a>
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h27
+    span:
+    - body
+    - 2207
+    - 2273
+  label: 贈彭官人
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h28
+    span:
+    - body
+    - 2273
+    - 2339
+  label: 贈扶風縣楊公馬公¶<md:KR5e0051_HFL_007-010b>
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h29
+    span:
+    - body
+    - 2339
+    - 2405
+  label: 岐陽鎮張同監問修行
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h30
+    span:
+    - body
+    - 2405
+    - 2471
+  label: 贈閻知宫
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h31
+    span:
+    - body
+    - 2471
+    - 2537
+  label: 寄白水馮公淄陽長老
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h32
+    span:
+    - body
+    - 2537
+    - 2603
+  label: 寄柳巨濟學錄
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h33
+    span:
+    - body
+    - 2603
+    - 2669
+  label: 贈三水三老先生
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h34
+    span:
+    - body
+    - 2669
+    - 2735
+  label: 贈靈陽子李大乘
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h35
+    span:
+    - body
+    - 2735
+    - 2801
+  label: 贈華亭張大悟
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h36
+    span:
+    - body
+    - 2801
+    - 2867
+  label: 華亭縣西菴主王公請住方丈
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h37
+    span:
+    - body
+    - 2867
+    - 2919
+  label: 悟黃糧(本名鷰歸梁)
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h38
+    span:
+    - body
+    - 2919
+    - 2971
+  label: 終南居環堵
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h39
+    span:
+    - body
+    - 2971
+    - 3023
+  label: 贈興平楊先生
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h40
+    span:
+    - body
+    - 3023
+    - 3090
+  label: 戰掉醜奴兒(本名添字醜奴兒)
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h41
+    span:
+    - body
+    - 3090
+    - 3140
+  label: 贈醮首劉大官
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h42
+    span:
+    - body
+    - 3140
+    - 3190
+  label: 贈劉叔建馬長吉
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h43
+    span:
+    - body
+    - 3190
+    - 3240
+  label: 贈萊州平等會首
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h44
+    span:
+    - body
+    - 3240
+    - 3290
+  label: 詠笻杖
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h45
+    span:
+    - body
+    - 3290
+    - 3391
+  label: 自嘆
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h46
+    span:
+    - body
+    - 3391
+    - 4104
+  label: 自戒
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h47
+    span:
+    - body
+    - 4104
+    - 4210
+  label: 冬天設粥益利甚多煩孫公副正留¶心無令斷絶甚荷奉
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR5e0051_CK-KZ-jye_007-h48
+    span:
+    - body
+    - 4210
+    - 4305
+  label: 離苦海(本名離別難)謹繼重陽師父韻
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h1
+    span:
+    - body
+    - 0
+    - 79
+  label: 鬭修行(本名鬭百花犯正官)
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h2
+    span:
+    - body
+    - 79
+    - 117
+  label: 島鍊子(贈雲中子蘇鉉)
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h3
+    span:
+    - body
+    - 117
+    - 155
+  label: 勸眾師兄訪道
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h4
+    span:
+    - body
+    - 155
+    - 193
+  label: 離塵
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h5
+    span:
+    - body
+    - 193
+    - 231
+  label: 贈中條山無爲子¶<md:KR5e0051_HFL_008-002a>
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h6
+    span:
+    - body
+    - 231
+    - 269
+  label: 華州王待詔乞詞
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h7
+    span:
+    - body
+    - 269
+    - 307
+  label: 贈清淨散人
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h8
+    span:
+    - body
+    - 307
+    - 345
+  label: 贈京兆藍黨謝敬人
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h9
+    span:
+    - body
+    - 345
+    - 383
+  label: 贈李舍人
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h10
+    span:
+    - body
+    - 383
+    - 421
+  label: 贈終南三道友¶<md:KR5e0051_HFL_008-003a>
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h11
+    span:
+    - body
+    - 421
+    - 459
+  label: 贈三水賈仙
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h12
+    span:
+    - body
+    - 459
+    - 497
+  label: 贈醴泉三畢先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h13
+    span:
+    - body
+    - 497
+    - 535
+  label: 隴州蕭防判言將來宜人分免是兒¶是女有無災難索詞
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h14
+    span:
+    - body
+    - 535
+    - 562
+  label: 連珠
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h15
+    span:
+    - body
+    - 562
+    - 600
+  label: 贈華亭完顏知縣
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h16
+    span:
+    - body
+    - 600
+    - 677
+  label: 宻州李節副求拄杖
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h17
+    span:
+    - body
+    - 677
+    - 715
+  label: 贈五會道眾
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h18
+    span:
+    - body
+    - 715
+    - 753
+  label: 贈甯海州于清一
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h19
+    span:
+    - body
+    - 753
+    - 791
+  label: 贈文登馬彥高
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h20
+    span:
+    - body
+    - 791
+    - 829
+  label: 贈張無塵先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h21
+    span:
+    - body
+    - 829
+    - 883
+  label: 臨江仙(和趙殿試)
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h22
+    span:
+    - body
+    - 883
+    - 937
+  label: 和無名先生韻
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h23
+    span:
+    - body
+    - 937
+    - 1042
+  label: 清心鏡(本名紅窗迥)
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h24
+    span:
+    - body
+    - 1042
+    - 1094
+  label: 得遇
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h25
+    span:
+    - body
+    - 1094
+    - 1146
+  label: 棄家
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h26
+    span:
+    - body
+    - 1146
+    - 1198
+  label: 樂眞風
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h27
+    span:
+    - body
+    - 1198
+    - 1250
+  label: 嘆前非
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h28
+    span:
+    - body
+    - 1250
+    - 1302
+  label: 喜今是
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h29
+    span:
+    - body
+    - 1302
+    - 1354
+  label: 搜己過
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h30
+    span:
+    - body
+    - 1354
+    - 1407
+  label: 祖菴環堵
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h31
+    span:
+    - body
+    - 1407
+    - 1459
+  label: 詠長安
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h32
+    span:
+    - body
+    - 1459
+    - 1511
+  label: 寄譚劉邱三師兄鹿衣
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h33
+    span:
+    - body
+    - 1511
+    - 1617
+  label: 贈鐵李先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h34
+    span:
+    - body
+    - 1617
+    - 1669
+  label: 贈老程先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h35
+    span:
+    - body
+    - 1669
+    - 1721
+  label: 贈京兆周七官
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h36
+    span:
+    - body
+    - 1721
+    - 1796
+  label: 寄長春邱師兄
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h37
+    span:
+    - body
+    - 1796
+    - 1849
+  label: 贈小李仙
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h38
+    span:
+    - body
+    - 1849
+    - 1901
+  label: 贈鄠縣小楊仙
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h39
+    span:
+    - body
+    - 1901
+    - 1953
+  label: 寄西菴李法師
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h40
+    span:
+    - body
+    - 1953
+    - 2005
+  label: 贈嚴先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h41
+    span:
+    - body
+    - 2005
+    - 2057
+  label: 贈侯明一
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h42
+    span:
+    - body
+    - 2057
+    - 2109
+  label: 京兆全眞菴
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h43
+    span:
+    - body
+    - 2109
+    - 2163
+  label: 贈長安李先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h44
+    span:
+    - body
+    - 2163
+    - 2218
+  label: 贈薛道清
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h45
+    span:
+    - body
+    - 2218
+    - 2271
+  label: 贈劉先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h46
+    span:
+    - body
+    - 2271
+    - 2323
+  label: 贈魏害風
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h47
+    span:
+    - body
+    - 2323
+    - 2375
+  label: 贈孫可道
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h48
+    span:
+    - body
+    - 2375
+    - 2429
+  label: 聞吳解元昆仲身化
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h49
+    span:
+    - body
+    - 2429
+    - 2481
+  label: 興平郭姑來投全眞堂下修行
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h50
+    span:
+    - body
+    - 2481
+    - 2588
+  label: 蒲城陸先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h51
+    span:
+    - body
+    - 2588
+    - 2641
+  label: 薄待詔求問
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h52
+    span:
+    - body
+    - 2641
+    - 2693
+  label: 楊待詔求問
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h53
+    span:
+    - body
+    - 2693
+    - 2747
+  label: 少華薄公丈丈索
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h54
+    span:
+    - body
+    - 2747
+    - 2799
+  label: 贈馬守清
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h55
+    span:
+    - body
+    - 2799
+    - 2874
+  label: 內修圃贈徐先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h56
+    span:
+    - body
+    - 2874
+    - 2928
+  label: 治病
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h57
+    span:
+    - body
+    - 2928
+    - 2981
+  label: 贈鞠得一
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h58
+    span:
+    - body
+    - 2981
+    - 3033
+  label: 贈馬先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h59
+    span:
+    - body
+    - 3033
+    - 3085
+  label: 贈華亭十殿試
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h60
+    span:
+    - body
+    - 3085
+    - 3114
+  label: 贈靈陽子李大乘
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h61
+    span:
+    - body
+    - 3114
+    - 3168
+  label: 內採藥贈隴州老田先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h62
+    span:
+    - body
+    - 3168
+    - 3220
+  label: 內耕種贈木張先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h63
+    span:
+    - body
+    - 3220
+    - 3451
+  label: 贈王菴主
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h64
+    span:
+    - body
+    - 3451
+    - 3506
+  label: 贈劉小官
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h65
+    span:
+    - body
+    - 3506
+    - 3558
+  label: 贈寂然子
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h66
+    span:
+    - body
+    - 3558
+    - 3612
+  label: 道友問修行
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h67
+    span:
+    - body
+    - 3612
+    - 3665
+  label: 華亭嚴因院主
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h68
+    span:
+    - body
+    - 3665
+    - 3770
+  label: 道友問予甚家門戸
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h69
+    span:
+    - body
+    - 3770
+    - 3825
+  label: 勉門人
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h70
+    span:
+    - body
+    - 3825
+    - 3879
+  label: 贈裴大器
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h71
+    span:
+    - body
+    - 3879
+    - 3933
+  label: 贈荔菲大隱
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h72
+    span:
+    - body
+    - 3933
+    - 4147
+  label: 瓜李諭
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h73
+    span:
+    - body
+    - 4147
+    - 4199
+  label: 顯決烈
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h74
+    span:
+    - body
+    - 4199
+    - 4359
+  label: 以示同流如此修持決證仙果
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h75
+    span:
+    - body
+    - 4359
+    - 4411
+  label: 寄四舍弟馬運甫
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h76
+    span:
+    - body
+    - 4411
+    - 4463
+  label: 戒捏怪
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h77
+    span:
+    - body
+    - 4463
+    - 4515
+  label: 戒掉粉洗麵
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h78
+    span:
+    - body
+    - 4515
+    - 4567
+  label: 示當厨造麫者
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h79
+    span:
+    - body
+    - 4567
+    - 4621
+  label: 勸醉者
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h80
+    span:
+    - body
+    - 4621
+    - 4673
+  label: 詠三教門人
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h81
+    span:
+    - body
+    - 4673
+    - 4725
+  label: 眞實語
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h82
+    span:
+    - body
+    - 4725
+    - 4777
+  label: 勸僧道和同
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h83
+    span:
+    - body
+    - 4777
+    - 4829
+  label: 戒華麗
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h84
+    span:
+    - body
+    - 4829
+    - 4881
+  label: 贈趙先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h85
+    span:
+    - body
+    - 4881
+    - 4934
+  label: 勸門人問道
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h86
+    span:
+    - body
+    - 4934
+    - 4988
+  label: 贈郭法師
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h87
+    span:
+    - body
+    - 4988
+    - 5094
+  label: 嘆世
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h88
+    span:
+    - body
+    - 5094
+    - 5146
+  label: 贈張先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h89
+    span:
+    - body
+    - 5146
+    - 5198
+  label: 嘆世
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h90
+    span:
+    - body
+    - 5198
+    - 5250
+  label: 贈文登宋法師
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h91
+    span:
+    - body
+    - 5250
+    - 5304
+  label: 贈益都府李進
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h92
+    span:
+    - body
+    - 5304
+    - 5411
+  label: 嘆世
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h93
+    span:
+    - body
+    - 5411
+    - 5464
+  label: 贈馬彥壽
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h94
+    span:
+    - body
+    - 5464
+    - 5518
+  label: 贈靈一子
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h95
+    span:
+    - body
+    - 5518
+    - 5570
+  label: 因何先生往甯海作詞以寄鄉人
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h96
+    span:
+    - body
+    - 5570
+    - 5620
+  label: 贈韋先生
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR5e0051_CK-KZ-jye_008-h97
+    span:
+    - body
+    - 5620
+    - 5661
+  label: 白觀音(本名白鶴子)贈吳知綱
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h1
+    span:
+    - body
+    - 0
+    - 52
+  label: 鴈靈妙方(本名雙鴈兒)謹繼重陽師父韻
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h2
+    span:
+    - body
+    - 52
+    - 131
+  label: 五靈妙仙(借柳詞韻)
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h3
+    span:
+    - body
+    - 131
+    - 208
+  label: 贈蓬瀛散人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h4
+    span:
+    - body
+    - 208
+    - 287
+  label: 贈趙八先生
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h5
+    span:
+    - body
+    - 287
+    - 366
+  label: 贈扶風縣淡公¶<md:KR5e0051_HFL_009-002a>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h6
+    span:
+    - body
+    - 366
+    - 445
+  label: 贈眾道友
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h7
+    span:
+    - body
+    - 445
+    - 487
+  label: 翫丹砂(本名浣溪沙)讚師叔玉蟾普明澄寂和公眞人辭世
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h8
+    span:
+    - body
+    - 487
+    - 529
+  label: 起慈悲
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h9
+    span:
+    - body
+    - 529
+    - 571
+  label: 立法梯¶<md:KR5e0051_HFL_009-003a>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h10
+    span:
+    - body
+    - 571
+    - 613
+  label: 贈于先生
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h11
+    span:
+    - body
+    - 613
+    - 655
+  label: 贈郝先生
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h12
+    span:
+    - body
+    - 655
+    - 697
+  label: 贈堂下道人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h13
+    span:
+    - body
+    - 697
+    - 739
+  label: 自詠
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h14
+    span:
+    - body
+    - 739
+    - 781
+  label: 述懷¶<md:KR5e0051_HFL_009-004a>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h15
+    span:
+    - body
+    - 781
+    - 823
+  label: 贈甘張二先生
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h16
+    span:
+    - body
+    - 823
+    - 865
+  label: 贈朱先生
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h17
+    span:
+    - body
+    - 865
+    - 907
+  label: 贈甯海于瓦𤮴
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h18
+    span:
+    - body
+    - 907
+    - 949
+  label: 贈堂下道人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h19
+    span:
+    - body
+    - 949
+    - 991
+  label: 贈華亭李濟川¶<md:KR5e0051_HFL_009-005a>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h20
+    span:
+    - body
+    - 991
+    - 1033
+  label: 贈張仙
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h21
+    span:
+    - body
+    - 1033
+    - 1075
+  label: 贈王劉二先生
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h22
+    span:
+    - body
+    - 1075
+    - 1117
+  label: 復用前韻
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h23
+    span:
+    - body
+    - 1117
+    - 1159
+  label: 贈堂下道人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h24
+    span:
+    - body
+    - 1159
+    - 1201
+  label: 贈閻先生¶<md:KR5e0051_HFL_009-006a>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h25
+    span:
+    - body
+    - 1201
+    - 1274
+  label: 平等會(本名相思會)繼古韻
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h26
+    span:
+    - body
+    - 1274
+    - 1329
+  label: 洞中天(本名鷓鴣天)寄呈馬運甫¶<md:KR5e0051_HFL_009-006b>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h27
+    span:
+    - body
+    - 1329
+    - 1384
+  label: 贈員先生
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h28
+    span:
+    - body
+    - 1384
+    - 1439
+  label: 贈昭然子¶<md:KR5e0051_HFL_009-007a>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h29
+    span:
+    - body
+    - 1439
+    - 1494
+  label: 全眞菴丹井
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h30
+    span:
+    - body
+    - 1494
+    - 1550
+  label: 玉樓春借柳詞韻贈雲中子¶<md:KR5e0051_HFL_009-007b>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h31
+    span:
+    - body
+    - 1550
+    - 1606
+  label: 寄長春子
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h32
+    span:
+    - body
+    - 1606
+    - 1662
+  label: 寄長安子¶<md:KR5e0051_HFL_009-008a>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h33
+    span:
+    - body
+    - 1662
+    - 1718
+  label: 寄長眞子
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h34
+    span:
+    - body
+    - 1718
+    - 1774
+  label: 贈磻溪張先生¶<md:KR5e0051_HFL_009-008b>
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h35
+    span:
+    - body
+    - 1774
+    - 1867
+  label: 蓬萊閣(本名秦樓月)贈𡵟山前譚二翁
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h36
+    span:
+    - body
+    - 1867
+    - 1960
+  label: 贈譚公
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h37
+    span:
+    - body
+    - 1960
+    - 2049
+  label: 贈譚公子
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h38
+    span:
+    - body
+    - 2049
+    - 2095
+  label: 讚重陽眞人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h39
+    span:
+    - body
+    - 2095
+    - 2141
+  label: 述懷
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h40
+    span:
+    - body
+    - 2141
+    - 2187
+  label: 讚尹眞人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h41
+    span:
+    - body
+    - 2187
+    - 2233
+  label: 詠海市
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h42
+    span:
+    - body
+    - 2233
+    - 2279
+  label: 借張修祖殿試韻
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h43
+    span:
+    - body
+    - 2279
+    - 2325
+  label: 贈馬彥高
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h44
+    span:
+    - body
+    - 2325
+    - 2371
+  label: 贈吳菴師
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h45
+    span:
+    - body
+    - 2371
+    - 2417
+  label: 贈門人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h46
+    span:
+    - body
+    - 2417
+    - 2463
+  label: 贈趙公
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h47
+    span:
+    - body
+    - 2463
+    - 2509
+  label: 勸宋公輔
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h48
+    span:
+    - body
+    - 2509
+    - 2555
+  label: 勸囘
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h49
+    span:
+    - body
+    - 2555
+    - 2648
+  label: 贈宋六郎
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h50
+    span:
+    - body
+    - 2648
+    - 2741
+  label: 贈姑水遲二翁
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h51
+    span:
+    - body
+    - 2741
+    - 2827
+  label: 贈邴三翁(聯珠)
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h52
+    span:
+    - body
+    - 2827
+    - 2920
+  label: 贈看焚船網人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h53
+    span:
+    - body
+    - 2920
+    - 2966
+  label: 贈門人
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h54
+    span:
+    - body
+    - 2966
+    - 3012
+  label: 赤岸橋頭勸燒船網
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR5e0051_CK-KZ-jye_009-h55
+    span:
+    - body
+    - 3012
+    - 3058
+  label: 贈于疃化網楊法師
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h1
+    span:
+    - body
+    - 0
+    - 42
+  label: 勸道
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h2
+    span:
+    - body
+    - 42
+    - 86
+  label: 金蓮出玉花(本名減字木蘭花)贈畢大先生
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h3
+    span:
+    - body
+    - 86
+    - 130
+  label: 勸劉法司放鸚鵡
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h4
+    span:
+    - body
+    - 130
+    - 174
+  label: 寄張知觀¶<md:KR5e0051_HFL_010-001b>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h5
+    span:
+    - body
+    - 174
+    - 218
+  label: 寄任節級
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h6
+    span:
+    - body
+    - 218
+    - 262
+  label: 贈劉公見惠鞋以詞贈之
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h7
+    span:
+    - body
+    - 262
+    - 347
+  label: 姜公惠蒲扇
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h8
+    span:
+    - body
+    - 347
+    - 436
+  label: 萊州倉使盧武義¶<md:KR5e0051_HFL_010-002b>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h9
+    span:
+    - body
+    - 436
+    - 480
+  label: 贈清淨菴主劉公
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h10
+    span:
+    - body
+    - 480
+    - 520
+  label: 贈劉同監
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h11
+    span:
+    - body
+    - 520
+    - 560
+  label: 繼張修祖殿試韻
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h12
+    span:
+    - body
+    - 560
+    - 596
+  label: 繼酒同監韻(聯珠)¶<md:KR5e0051_HFL_010-003b>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h13
+    span:
+    - body
+    - 596
+    - 640
+  label: 清眞子姚公索
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h14
+    span:
+    - body
+    - 640
+    - 684
+  label: 贈范明叔㯶扇
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h15
+    span:
+    - body
+    - 684
+    - 728
+  label: 于疃于吉先索
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h16
+    span:
+    - body
+    - 728
+    - 772
+  label: 牟平縣劉穩欲自焚身遂作此詞急¶救其性命
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h17
+    span:
+    - body
+    - 772
+    - 812
+  label: 姜公惠故紙
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h18
+    span:
+    - body
+    - 812
+    - 957
+  label: 桃源憶故人重陽師父相引登蓬萊閣
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h19
+    span:
+    - body
+    - 957
+    - 1005
+  label: 寄譚劉郝三師友
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h20
+    span:
+    - body
+    - 1005
+    - 1053
+  label: 得遇
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h21
+    span:
+    - body
+    - 1053
+    - 1101
+  label: 自悟
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h22
+    span:
+    - body
+    - 1101
+    - 1149
+  label: 思遼陽高巨才
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h23
+    span:
+    - body
+    - 1149
+    - 1197
+  label: 贈孔菴主昆仲
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h24
+    span:
+    - body
+    - 1197
+    - 1245
+  label: 勸長安三壇李法師
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h25
+    span:
+    - body
+    - 1245
+    - 1293
+  label: 桃源遁客問道
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h26
+    span:
+    - body
+    - 1293
+    - 1341
+  label: 五臺月長老來點茶
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h27
+    span:
+    - body
+    - 1341
+    - 1422
+  label: 贈蔡先生翁母(攢三字)
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h28
+    span:
+    - body
+    - 1422
+    - 1470
+  label: 贈老姚先生
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h29
+    span:
+    - body
+    - 1470
+    - 1518
+  label: 何先生欲遊海島以竹杖贈之¶<md:KR5e0051_HFL_010-007b>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h30
+    span:
+    - body
+    - 1518
+    - 1588
+  label: 寄趙公綽殿試
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h31
+    span:
+    - body
+    - 1588
+    - 1629
+  label: 寄張知觀(聯珠)
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h32
+    span:
+    - body
+    - 1629
+    - 1677
+  label: 贈古劉二先生
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h33
+    span:
+    - body
+    - 1677
+    - 1725
+  label: 寄主簿王彥文
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h34
+    span:
+    - body
+    - 1725
+    - 1773
+  label: 贈李四官
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h35
+    span:
+    - body
+    - 1773
+    - 1820
+  label: 贈鄭先生
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h36
+    span:
+    - body
+    - 1820
+    - 1868
+  label: 贈亭川衆道友
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h37
+    span:
+    - body
+    - 1868
+    - 1908
+  label: 贈董先生(藏頭連珠)
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h38
+    span:
+    - body
+    - 1908
+    - 1952
+  label: 贈董先生
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h39
+    span:
+    - body
+    - 1952
+    - 1984
+  label: 贈華亭仙大師(攢三)
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h40
+    span:
+    - body
+    - 1984
+    - 2032
+  label: 赴黃籙醮贈道眾
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h41
+    span:
+    - body
+    - 2032
+    - 2129
+  label: 舍弟運甫有書議葬事以詞答之¶<md:KR5e0051_HFL_010-010a>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h42
+    span:
+    - body
+    - 2129
+    - 2176
+  label: 天道無親(本名甘草子)勸眾道友
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h43
+    span:
+    - body
+    - 2176
+    - 2223
+  label: 勸董公道友
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h44
+    span:
+    - body
+    - 2223
+    - 2325
+  label: 傳妙道(本名傳花枝)借柳詞韻
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h45
+    span:
+    - body
+    - 2325
+    - 2420
+  label: 滿庭芳迷碁引
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h46
+    span:
+    - body
+    - 2420
+    - 2515
+  label: 嘆名利
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h47
+    span:
+    - body
+    - 2515
+    - 2610
+  label: 出樊籠贈京兆劉法司
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h48
+    span:
+    - body
+    - 2610
+    - 2705
+  label: 重遇吟
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h49
+    span:
+    - body
+    - 2705
+    - 2800
+  label: 贈趙先生母蓬瀛散人
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h50
+    span:
+    - body
+    - 2800
+    - 2895
+  label: 覺覺覺
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h51
+    span:
+    - body
+    - 2895
+    - 2990
+  label: 離苦海贈張二官
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h52
+    span:
+    - body
+    - 2990
+    - 3085
+  label: 論金玉
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h53
+    span:
+    - body
+    - 3085
+    - 3180
+  label: 處自然¶<md:KR5e0051_HFL_010-014a>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h54
+    span:
+    - body
+    - 3180
+    - 3275
+  label: 氷雪亭題晏子禮
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h55
+    span:
+    - body
+    - 3275
+    - 3370
+  label: 赴萊州黃籙大醮作
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h56
+    span:
+    - body
+    - 3370
+    - 3465
+  label: 刀圭法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h57
+    span:
+    - body
+    - 3465
+    - 3560
+  label: 和張飛卿殿試韻
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h58
+    span:
+    - body
+    - 3560
+    - 3695
+  label: 讚重陽眞人顯異
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h59
+    span:
+    - body
+    - 3695
+    - 3790
+  label: 退姜四翁所惠團襖
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h60
+    span:
+    - body
+    - 3790
+    - 3885
+  label: 嘆憨漢¶<md:KR5e0051_HFL_010-016b>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h61
+    span:
+    - body
+    - 3885
+    - 3980
+  label: 心自笑
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h62
+    span:
+    - body
+    - 3980
+    - 4075
+  label: 黃縣金玉菴
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h63
+    span:
+    - body
+    - 4075
+    - 4170
+  label: 證仙果
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h64
+    span:
+    - body
+    - 4170
+    - 4265
+  label: 贈君唐括氏兒捨子出家以詞贈之
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h65
+    span:
+    - body
+    - 4265
+    - 4360
+  label: 不看謁
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h66
+    span:
+    - body
+    - 4360
+    - 4455
+  label: 夜叉婆
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h67
+    span:
+    - body
+    - 4455
+    - 4550
+  label: 覺前非
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h68
+    span:
+    - body
+    - 4550
+    - 4645
+  label: 懷修鍊
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h69
+    span:
+    - body
+    - 4645
+    - 4740
+  label: 悟生死
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h70
+    span:
+    - body
+    - 4740
+    - 4835
+  label: 傀儡諭¶<md:KR5e0051_HFL_010-020a>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h71
+    span:
+    - body
+    - 4835
+    - 4930
+  label: 自破坐
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h72
+    span:
+    - body
+    - 4930
+    - 5025
+  label: 降心魔
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h73
+    span:
+    - body
+    - 5025
+    - 5120
+  label: 骷髏樣
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h74
+    span:
+    - body
+    - 5120
+    - 5215
+  label: 忍忍忍
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h75
+    span:
+    - body
+    - 5215
+    - 5310
+  label: 得眞樂
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h76
+    span:
+    - body
+    - 5310
+    - 5405
+  label: 和芝陽靈元子衛信道韻
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h77
+    span:
+    - body
+    - 5405
+    - 5500
+  label: 復用前韻
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h78
+    span:
+    - body
+    - 5500
+    - 5595
+  label: 離眾生示門人
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h79
+    span:
+    - body
+    - 5595
+    - 5690
+  label: 混元劉法師昇化以詞讚之
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h80
+    span:
+    - body
+    - 5690
+    - 5881
+  label: 讚重陽眞人出現¶<md:KR5e0051_HFL_010-023b>
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h81
+    span:
+    - body
+    - 5881
+    - 5976
+  label: 贈辛五翁姜四翁
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h82
+    span:
+    - body
+    - 5976
+    - 6071
+  label: 贈萊陽縣眾醮首
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h83
+    span:
+    - body
+    - 6071
+    - 6166
+  label: 赴登州黃籙大醮
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR5e0051_CK-KZ-jye_010-h84
+    span:
+    - body
+    - 6166
+    - 6261
+  label: 文山七寶會眾剏菴告名因而示詞
+  type: section
+  level: 3
+hash: sha256:8903c202bad447d88616fad38148e1f688b8899a666af0b9fe24fa46e64c99d2
