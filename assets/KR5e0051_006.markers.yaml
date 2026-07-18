@@ -56,6 +56,7 @@ markers:
       ', id: KR5e0051_krp_006-bkkkrnewl7}
   - {type: line-break, offset: 49, content: '', id: KR5e0051_HFL_006-001a08}
   - {type: punctuation, offset: 56, content: (, id: KR5e0051_krp_006-bkkpn1}
+  - {type: voice, offset: 56, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 59, content: /, id: KR5e0051_krp_006-bkkpn2}
   - {type: punctuation, offset: 62, content: ), id: KR5e0051_krp_006-bkkpn3}
   - {type: 'kr:newline', offset: 62, content: '
@@ -95,6 +96,7 @@ markers:
       ', id: KR5e0051_krp_006-bkkkrnewl14}
   - {type: line-break, offset: 119, content: '', id: KR5e0051_HFL_006-001b04}
   - {type: punctuation, offset: 122, content: (, id: KR5e0051_krp_006-bkkpn4}
+  - {type: voice, offset: 122, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 124, content: /, id: KR5e0051_krp_006-bkkpn5}
   - {type: punctuation, offset: 126, content: ), id: KR5e0051_krp_006-bkkpn6}
   - {type: 'kr:newline', offset: 126, content: '
@@ -176,6 +178,7 @@ markers:
   - {type: line-break, offset: 251, content: '', id: KR5e0051_HFL_006-002a05}
   - {type: indent, offset: 251, content: 　　　, id: KR5e0051_krp_006-bkkind8}
   - {type: punctuation, offset: 254, content: (, id: KR5e0051_krp_006-bkkpn7}
+  - {type: voice, offset: 254, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 256, content: /, id: KR5e0051_krp_006-bkkpn8}
   - {type: punctuation, offset: 258, content: ), id: KR5e0051_krp_006-bkkpn9}
   - {type: 'kr:newline', offset: 258, content: '
@@ -291,6 +294,7 @@ markers:
   - {type: indent, offset: 552, content: 　　　, id: KR5e0051_krp_006-bkkind9}
   - {type: variant, offset: 552, length: 7, content: 慈惠歌藏頭拆字, CK-KZ-jye: ''}
   - {type: punctuation, offset: 555, content: (, id: KR5e0051_krp_006-bkkpn10}
+  - {type: voice, offset: 555, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 557, content: /, id: KR5e0051_krp_006-bkkpn11}
   - {type: punctuation, offset: 559, content: ), id: KR5e0051_krp_006-bkkpn12}
   - {type: 'kr:newline', offset: 559, content: '
@@ -359,6 +363,7 @@ markers:
       ', id: KR5e0051_krp_006-bkkkrnewl59}
   - {type: line-break, offset: 729, content: '', id: KR5e0051_HFL_006-003b05}
   - {type: punctuation, offset: 733, content: (, id: KR5e0051_krp_006-bkkpn13}
+  - {type: voice, offset: 733, length: 4, name: note, id: n5}
   - {type: punctuation, offset: 735, content: /, id: KR5e0051_krp_006-bkkpn14}
   - {type: punctuation, offset: 737, content: ), id: KR5e0051_krp_006-bkkpn15}
   - {type: 'kr:newline', offset: 737, content: '
@@ -368,6 +373,7 @@ markers:
   - {type: indent, offset: 737, content: 　　　, id: KR5e0051_krp_006-bkkind10}
   - {type: variant, offset: 737, length: 7, content: 普救歌藏頭拆字, CK-KZ-jye: ''}
   - {type: punctuation, offset: 740, content: (, id: KR5e0051_krp_006-bkkpn16}
+  - {type: voice, offset: 740, length: 4, name: note, id: n6}
   - {type: punctuation, offset: 742, content: /, id: KR5e0051_krp_006-bkkpn17}
   - {type: punctuation, offset: 744, content: ), id: KR5e0051_krp_006-bkkpn18}
   - {type: 'kr:newline', offset: 744, content: '
@@ -1150,4 +1156,4 @@ markers:
 
       ', id: KR5e0051_krp_006-bkkkrnewl197}
   back: []
-hash: sha256:8ee0597927e0d945dcb0cfe3682923fe1350107934f20b72b0f93c076019075c
+hash: sha256:b972d8cb670d16a95841eef1edd9b7cb5580391e7969ed7e55a6da222f8770ff

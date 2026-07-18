@@ -950,6 +950,7 @@ markers:
       ', id: KR5e0051_YP-C_001-bkkkrnewl199}
   - {type: line-break, offset: 1939, content: '', id: KR5e0051_YP-C_17weiji-06-0009a02}
   - {type: punctuation, offset: 1941, content: (, id: KR5e0051_YP-C_001-bkkpn1}
+  - {type: voice, offset: 1941, length: 20, name: note, id: n1}
   - {type: punctuation, offset: 1961, content: ), id: KR5e0051_YP-C_001-bkkpn2}
   - {type: 'kr:newline', offset: 1961, content: '
 
@@ -2204,6 +2205,7 @@ markers:
       ', id: KR5e0051_YP-C_001-bkkkrnewl473}
   - {type: line-break, offset: 4376, content: '', id: KR5e0051_YP-C_17weiji-06-0019a16}
   - {type: punctuation, offset: 4380, content: (, id: KR5e0051_YP-C_001-bkkpn3}
+  - {type: voice, offset: 4380, length: 19, name: note, id: n2}
   - {type: punctuation, offset: 4399, content: ), id: KR5e0051_YP-C_001-bkkpn4}
   - {type: 'kr:newline', offset: 4399, content: '
 
@@ -2229,6 +2231,7 @@ markers:
   - {type: line-break, offset: 4428, content: '', id: KR5e0051_YP-C_17weiji-06-0019b05}
   - {type: indent, offset: 4428, content: 　　, id: KR5e0051_YP-C_001-bkkind144}
   - {type: punctuation, offset: 4429, content: (, id: KR5e0051_YP-C_001-bkkpn5}
+  - {type: voice, offset: 4429, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 4431, content: ), id: KR5e0051_YP-C_001-bkkpn6}
   - {type: 'kr:newline', offset: 4431, content: '
 
@@ -2240,6 +2243,7 @@ markers:
       ', id: KR5e0051_YP-C_001-bkkkrnewl480}
   - {type: line-break, offset: 4455, content: '', id: KR5e0051_YP-C_17weiji-06-0019b08}
   - {type: punctuation, offset: 4455, content: (, id: KR5e0051_YP-C_001-bkkpn7}
+  - {type: voice, offset: 4455, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 4459, content: ), id: KR5e0051_YP-C_001-bkkpn8}
   - {type: 'kr:newline', offset: 4459, content: '
 
@@ -2923,4 +2927,4 @@ markers:
 
       ', id: KR5e0051_YP-C_001-bkkkrnewl630}
   back: []
-hash: sha256:e4aae7f91d77a0f49212d2821086abcc194159d074f99430376cb5c96cecb869
+hash: sha256:4099247eaf9e9dc242262572085d4897f37fbbcd41f001a84937709cf8e1d634

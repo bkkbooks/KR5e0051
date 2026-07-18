@@ -858,6 +858,7 @@ markers:
   - {type: line-break, offset: 1939, content: '', id: KR5e0051_CK-KZ_01p009a01}
   - {type: indent, offset: 1939, content: 　　, id: KR5e0051_CK-KZ_001-bkkind69}
   - {type: punctuation, offset: 1941, content: (, id: KR5e0051_CK-KZ_001-bkkpn1}
+  - {type: voice, offset: 1941, length: 20, name: note, id: n1}
   - {type: punctuation, offset: 1961, content: ), id: KR5e0051_CK-KZ_001-bkkpn2}
   - {type: 'kr:newline', offset: 1961, content: '
 
@@ -1934,6 +1935,7 @@ markers:
       ', id: KR5e0051_CK-KZ_001-bkkkrnewl405}
   - {type: line-break, offset: 4376, content: '', id: KR5e0051_CK-KZ_01p019a15}
   - {type: punctuation, offset: 4380, content: (, id: KR5e0051_CK-KZ_001-bkkpn3}
+  - {type: voice, offset: 4380, length: 19, name: note, id: n2}
   - {type: punctuation, offset: 4399, content: ), id: KR5e0051_CK-KZ_001-bkkpn4}
   - {type: 'kr:newline', offset: 4399, content: '
 
@@ -1959,6 +1961,7 @@ markers:
   - {type: line-break, offset: 4428, content: '', id: KR5e0051_CK-KZ_01p019b05}
   - {type: indent, offset: 4428, content: 　　, id: KR5e0051_CK-KZ_001-bkkind145}
   - {type: punctuation, offset: 4429, content: (, id: KR5e0051_CK-KZ_001-bkkpn5}
+  - {type: voice, offset: 4429, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 4431, content: ), id: KR5e0051_CK-KZ_001-bkkpn6}
   - {type: 'kr:newline', offset: 4431, content: '
 
@@ -1970,6 +1973,7 @@ markers:
       ', id: KR5e0051_CK-KZ_001-bkkkrnewl412}
   - {type: line-break, offset: 4455, content: '', id: KR5e0051_CK-KZ_01p019b08}
   - {type: punctuation, offset: 4455, content: (, id: KR5e0051_CK-KZ_001-bkkpn7}
+  - {type: voice, offset: 4455, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 4459, content: ), id: KR5e0051_CK-KZ_001-bkkpn8}
   - {type: 'kr:newline', offset: 4459, content: '
 
@@ -2557,4 +2561,4 @@ markers:
 
       ', id: KR5e0051_CK-KZ_001-bkkkrnewl538}
   back: []
-hash: sha256:48820c7c89acde21b5c58b598b875a0038524d1bd03d73ba415d4511220b64a1
+hash: sha256:14f94576371d31750a05d60e8778929335889865e9be1337b0af37b2b19f0b7d

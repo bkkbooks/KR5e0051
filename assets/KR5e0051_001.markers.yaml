@@ -1149,6 +1149,7 @@ markers:
   - {type: variant, offset: 1934, length: 22, content: 再遇師父重陽憫化妙行眞人師叔玉蟾普明澄寂眞人, CK-KZ-jye: ''}
   - {type: page-break, offset: 1934, content: '', id: KR5e0051_YP-C_17weiji-06-0009a, image: JY199/17weiji-06-0009a.png}
   - {type: punctuation, offset: 1936, content: (, id: KR5e0051_krp_001-bkkpn1}
+  - {type: voice, offset: 1936, length: 20, name: note, id: n1}
   - {type: substitution, offset: 1944, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
   - {type: punctuation, offset: 1946, content: /, id: KR5e0051_krp_001-bkkpn2}
   - {type: substitution, offset: 1954, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
@@ -2514,6 +2515,7 @@ markers:
       ', id: KR5e0051_krp_001-bkkkrnewl429}
   - {type: line-break, offset: 4364, content: '', id: KR5e0051_HFL_001-020b01}
   - {type: punctuation, offset: 4375, content: (, id: KR5e0051_krp_001-bkkpn4}
+  - {type: voice, offset: 4375, length: 19, name: note, id: n2}
   - {type: variant, offset: 4379, length: 1, content: 鎮, CK-KZ: 鎭}
   - {type: variant, offset: 4379, length: 1, content: 鎮, CK-KZ-jye: 鎭}
   - {type: variant, offset: 4379, length: 1, content: 鎮, YP-C: 鎭}
@@ -2542,6 +2544,7 @@ markers:
   - {type: line-break, offset: 4423, content: '', id: KR5e0051_HFL_001-020b05}
   - {type: indent, offset: 4423, content: 　　　, id: KR5e0051_krp_001-bkkind166}
   - {type: punctuation, offset: 4424, content: (, id: KR5e0051_krp_001-bkkpn7}
+  - {type: voice, offset: 4424, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 4425, content: /, id: KR5e0051_krp_001-bkkpn8}
   - {type: punctuation, offset: 4426, content: ), id: KR5e0051_krp_001-bkkpn9}
   - {type: 'kr:newline', offset: 4426, content: '
@@ -2558,6 +2561,7 @@ markers:
       ', id: KR5e0051_krp_001-bkkkrnewl435}
   - {type: line-break, offset: 4443, content: '', id: KR5e0051_HFL_001-020b07}
   - {type: punctuation, offset: 4450, content: (, id: KR5e0051_krp_001-bkkpn10}
+  - {type: voice, offset: 4450, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 4452, content: /, id: KR5e0051_krp_001-bkkpn11}
   - {type: punctuation, offset: 4454, content: ), id: KR5e0051_krp_001-bkkpn12}
   - {type: 'kr:newline', offset: 4454, content: '
@@ -3361,4 +3365,4 @@ markers:
 
       ', id: KR5e0051_krp_001-bkkkrnewl571}
   back: []
-hash: sha256:912bb25becf55265d2c99d9e763b71c8b9cefda5a220a7ca1b0d9a468e5a40af
+hash: sha256:731ffb6ffedf947949681e67307a5fd4c795782273118398fa1fc0734aa279ac

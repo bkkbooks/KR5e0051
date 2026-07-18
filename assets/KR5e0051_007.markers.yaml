@@ -57,6 +57,7 @@ markers:
   - {type: indent, offset: 86, content: 　　　, id: KR5e0051_krp_007-bkkind2}
   - {type: variant, offset: 86, length: 8, content: 十報恩本名瑞鷓鴣, CK-KZ-jye: ''}
   - {type: punctuation, offset: 89, content: (, id: KR5e0051_krp_007-bkkpn1}
+  - {type: voice, offset: 89, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 92, content: /, id: KR5e0051_krp_007-bkkpn2}
   - {type: punctuation, offset: 94, content: ), id: KR5e0051_krp_007-bkkpn3}
   - {type: 'kr:newline', offset: 94, content: '
@@ -612,6 +613,7 @@ markers:
       ', id: KR5e0051_krp_007-bkkkrnewl104}
   - {type: line-break, offset: 1126, content: '', id: KR5e0051_HFL_007-005b06}
   - {type: punctuation, offset: 1141, content: (, id: KR5e0051_krp_007-bkkpn4}
+  - {type: voice, offset: 1141, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 1143, content: /, id: KR5e0051_krp_007-bkkpn5}
   - {type: punctuation, offset: 1145, content: ), id: KR5e0051_krp_007-bkkpn6}
   - {type: 'kr:newline', offset: 1145, content: '
@@ -737,6 +739,7 @@ markers:
   - {type: indent, offset: 1361, content: 　　　, id: KR5e0051_krp_007-bkkind46}
   - {type: variant, offset: 1361, length: 12, content: 爇心香本名行香子夫婦分離, CK-KZ-jye: ''}
   - {type: punctuation, offset: 1364, content: (, id: KR5e0051_krp_007-bkkpn7}
+  - {type: voice, offset: 1364, length: 5, name: note, id: n3}
   - {type: punctuation, offset: 1367, content: /, id: KR5e0051_krp_007-bkkpn8}
   - {type: punctuation, offset: 1369, content: ), id: KR5e0051_krp_007-bkkpn9}
   - {type: 'kr:newline', offset: 1369, content: '
@@ -1555,6 +1558,7 @@ markers:
   - {type: variant, offset: 3098, length: 1, content: 黄, YP-C: 黃}
   - {type: substitution, offset: 3098, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 3100, content: (, id: KR5e0051_krp_007-bkkpn10}
+  - {type: voice, offset: 3100, length: 5, name: note, id: n4}
   - {type: substitution, offset: 3102, original: 鷰, replacement: 燕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17765}}
   - {type: punctuation, offset: 3103, content: /, id: KR5e0051_krp_007-bkkpn11}
   - {type: punctuation, offset: 3105, content: ), id: KR5e0051_krp_007-bkkpn12}
@@ -1666,6 +1670,7 @@ markers:
   - {type: indent, offset: 3272, content: 　　　, id: KR5e0051_krp_007-bkkind76}
   - {type: variant, offset: 3272, length: 12, content: 戰掉醜奴兒本名添字醜奴兒, CK-KZ-jye: ''}
   - {type: punctuation, offset: 3277, content: (, id: KR5e0051_krp_007-bkkpn13}
+  - {type: voice, offset: 3277, length: 7, name: note, id: n5}
   - {type: punctuation, offset: 3281, content: /, id: KR5e0051_krp_007-bkkpn14}
   - {type: punctuation, offset: 3284, content: ), id: KR5e0051_krp_007-bkkpn15}
   - {type: 'kr:newline', offset: 3284, content: '
@@ -2273,6 +2278,7 @@ markers:
   - {type: indent, offset: 4520, content: 　　　, id: KR5e0051_krp_007-bkkind124}
   - {type: variant, offset: 4520, length: 16, content: 離苦海本名離别難謹繼重陽師父韻縁, CK-KZ-jye: 緣}
   - {type: punctuation, offset: 4523, content: (, id: KR5e0051_krp_007-bkkpn16}
+  - {type: voice, offset: 4523, length: 5, name: note, id: n6}
   - {type: punctuation, offset: 4526, content: /, id: KR5e0051_krp_007-bkkpn17}
   - {type: variant, offset: 4526, length: 1, content: 别, CK-KZ: 別}
   - {type: variant, offset: 4526, length: 1, content: 别, YP-C: 別}
@@ -2372,4 +2378,4 @@ markers:
 
       ', id: KR5e0051_krp_007-bkkkrnewl396}
   back: []
-hash: sha256:fe56fcc6c253f25a52d2174e4fae54e1cadc8ed80867c98db4e6ce1ecb5fb196
+hash: sha256:98cac1c1fdcea6cd8a2d18af45cce1483341d33cd844ad961b07f089775e9fb9
